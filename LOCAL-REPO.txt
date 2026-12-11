@@ -1,0 +1,3 @@
+Offline repository generated with repo-add from the 359 package archives in packages/.
+Pacman dependency resolution was run with an empty installed-package database and empty cache; all 359 package URLs resolved to file:// paths on the USB.
+No network repository is configured by INSTALL.sh.

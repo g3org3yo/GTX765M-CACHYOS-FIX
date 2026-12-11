@@ -1,0 +1,21 @@
+GTX765M-CACHYOS-FIX
+Version: 2.3.0-xfce-x11-experimental
+Date: 2026-12-11
+Status: PROVEN ON REAL HARDWARE (2026-12-11)
+Target GPU: NVIDIA GeForce GTX 765M (Kepler/GK106M, PCI 10de:11e2 tested)
+Driver: nvidia-470xx-dkms 470.256.02-22
+Kernels: linux-cachyos-lts 6.18.67-1 + headers; DKMS also built for the
+         tested normal kernel 7.3.8-1-cachyos
+Desktop: XFCE 4.20 on X11 (session xfce.desktop; XDG_SESSION_TYPE=x11)
+Display manager: LightDM (lightdm-gtk-greeter, user-session=xfce)
+Offline package closure: 359 archives (x86_64 / x86_64_v3 / any)
+Local repository: packages/offline.db (repo-add), Server=file://<USB>/packages
+Install command: sudo bash ./INSTALL.sh
+Mode: controlled rescue; display verified on the physical laptop
+Changes in 2.3.0:
+  - FIX: validation now accepts compressed .ko.zst kernel modules (CachyOS),
+         eliminating the false "4 problem(s)" report after a working install.
+  - DKMS now builds/verifies for every installed kernel (LTS + running kernel).
+  - PCI ID check accepts the tested 10de:11e2 (plus 11dd/11e1 Kepler variants).
+  - Added CHANGELOG.md, RESCUE-TEST-RESULTS.md, POST-INSTALL-TEST.md, tests/.
+Note: 359 binary packages are NOT in git; they stay on the USB bundle.

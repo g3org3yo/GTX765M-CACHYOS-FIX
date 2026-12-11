@@ -1,0 +1,11 @@
+Detached package signatures present: 359 / 359 (.sig beside each archive).
+Signers: CachyOS and Arch Linux (trusted by the standard CachyOS/Arch keyrings).
+
+The installer verifies every package SHA-256 (packages/SHA256SUMS) BEFORE changing
+the system and aborts if any digest mismatches. The offline repository is consumed
+with SigLevel = Optional TrustAll so a rescue system never dead-ends on a missing
+keyring entry; this is a deliberate choice for the controlled experiment.
+
+To re-check GPG signatures manually:
+  pacman-key --verify packages/<name>.pkg.tar.zst.sig
+  # or: gpg --verify packages/<name>.pkg.tar.zst.sig packages/<name>.pkg.tar.zst

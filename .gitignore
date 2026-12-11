@@ -1,0 +1,13 @@
+# Package archives and signatures are shipped on the USB, not committed.
+packages/*.pkg.tar.zst
+packages/*.pkg.tar.xz
+packages/*.sig
+
+# Generated archives / artifacts
+*.zip
+*.tar.gz
+*.img
+
+# OS cruft
+.DS_Store
+Thumbs.db
