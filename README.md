@@ -1,5 +1,7 @@
 # GTX765M-CACHYOS-FIX
 
+[![release](https://img.shields.io/github/v/release/g3org3yo/GTX765M-CACHYOS-FIX?label=download)](https://github.com/g3org3yo/GTX765M-CACHYOS-FIX/releases/latest)
+
 Offline **rescue installer** for an old laptop whose NVIDIA **GeForce GTX 765M**
 (Kepler / GK106M, PCI `10de:11e2`) cannot start a modern KDE Plasma/Wayland
 session on CachyOS — it boots to a black screen.
